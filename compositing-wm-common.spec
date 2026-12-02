@@ -4,10 +4,10 @@
 Summary:	Common tools for compositing window managers
 Name:		%{rname}-common
 Version:	2018.0
-Release:	1
+Release:	2
 Group:		System/X11
 License:	GPLv2+
-Url:		https://www.mandriva.com
+Url:		https://mandriva.com/
 Source0:	%{rname}.xinit
 Source1:	%{rname}.sysconfig
 Source2:	%{rname}-start
